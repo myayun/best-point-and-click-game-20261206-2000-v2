@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>A Letter for the Lighthouse — a point and click tale</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="scene" width="1280" height="720"></canvas>
+
+  <div id="objective"><span id="objective-text"></span></div>
+
+  <div id="hotspot-label" class="hidden"></div>
+
+  <div id="dialogue" class="hidden">
+    <div id="speaker"></div>
+    <div id="dialogue-text"></div>
+    <div id="dialogue-hint">click / space to continue</div>
+  </div>
+
+  <div id="inventory">
+    <div id="inventory-title">Satchel</div>
+    <div id="inventory-slots"></div>
+    <div id="inventory-hint">Click an object, then click the world to use it &middot; 1&ndash;6 select &middot; Esc put away</div>
+  </div>
+
+  <div id="title-card">
+    <h1>A Letter for the Lighthouse</h1>
+    <p class="subtitle">a point-and-click tale of one last delivery</p>
+    <p class="howto">Click a glowing spot to walk there and look, talk, or take.
+      Click an object in your satchel, then click the world to use it.
+      Mrs. Heddle is waiting in the post office &mdash; and the tide is turning.</p>
+    <button id="begin-button">Begin the delivery</button>
+    <p class="credit">An original story, painted in code. No sounds are loaded; the chimes are
+      synthesized in your browser.</p>
+  </div>
+
+  <div id="ending" class="hidden">
+    <h1>Delivered.</h1>
+    <p id="ending-text"></p>
+    <p id="ending-stats"></p>
+    <button id="again-button">Deliver it again</button>
+  </div>
+</div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
